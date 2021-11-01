@@ -1,6 +1,6 @@
 # How to use
 
-After you [started](Starting_the_project.md) this project you will be asked a few questions before displaying anything.
+After you [started]([Start.md](https://github.com/muellevin/RARS_Game_of_Life/wiki/Start)) this project you will be asked a few questions before displaying anything.
 
 First you will be asked abput the cell size. With increasing cell size you will have less cells that are displayed (e.g. cell size 1 on fpgrars -> 76800 cells; cell size 2 -> 19200 cells).
 
@@ -11,8 +11,9 @@ On rars you will be questionized about the display size you have. You can see an
 Now you will be asked which rule you want to use. So far i only added 4 rules:
 1. The normal (Conway) rul
 2. Anti Conway
-3. A rule which will show you an labaryinth structure
-4. And at last the Copy world.
+3. The Copy world.
+4. A rule which will show you an labaryinth structure
+
 
 After chososing the rule, you will be asked to set a time delay between generations. Since rars is already quiet slow and even fpgrars need some time when choosing cell size 1/2 Pixels you might just set it to 0.
 
