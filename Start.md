@@ -17,7 +17,7 @@ After that the programm  will ask you a few question before starting the game.
 
 On my test runs i got often the error `libEGL warning: DRI2: failed to authenticate`. Anyway it still worked.
 
-Now go to [Using]([Usage.md](https://github.com/muellevin/RARS_Game_of_Life/wiki/Usage)) to see what you can do.
+Now go to [Using](https://github.com/muellevin/RARS_Game_of_Life/wiki/Usage) to see what you can do.
 <br>
 
 ## Using RARS
