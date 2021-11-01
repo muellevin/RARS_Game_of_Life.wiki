@@ -8,5 +8,5 @@ You can add your own objects and rules. In order to do this you might want to lo
 
 Here you can see the demo video:
 <video width="320" height="240" controls>
-  <source src="images/demo.mp4" type="video/mp4">
+  <source src="https://github.com/muellevin/RARS_Game_of_Life/wiki/images/demo.mp4" type="video/mp4">
 </video>
