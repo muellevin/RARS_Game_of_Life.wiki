@@ -28,4 +28,4 @@ Since i am using the Display of rars you will need to open the `main.asm` with t
 
 You can activate the rars Display and the Keyboard Input under `Tools` and then choose the `Bitmap Display` and `Keyboard and Display MMIO Simulator`.
 
-Now go to [Using](using.md) to see what you can do.
+Now go to [Using](https://github.com/muellevin/RARS_Game_of_Life/wiki/Usage) to see what you can do.
