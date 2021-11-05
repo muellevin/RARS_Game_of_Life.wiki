@@ -40,7 +40,7 @@ Note that on rars you need to use the ``Keyboard and Display MMIO Simulator`` an
 
 - ``c``: Some people might dislike the default colour i set. With this command you will be asked about a new colour. Note: The colour must be an <b>integer</b> otherwise the the enviroment will crash.
 
-- ``o``: With ``o`` you can draw some objects. You will be asked where you want to place it. So far i only added 1: ``glider`` and 2: a ``smiley``.
+- ``o``: With ``o`` you can draw some objects. You will be asked where you want to place it. So far i only added 1: ``glider``, 2: a ``smiley``, 3: ``r-Pentomino`` and 4: ``glider gun``.
 
 - ``r``: This resets the whole game and the initianal questions will be asked again. The question about which rars "version" you are using will not be asked again. On rars you still will be questioned about the display size since you might want to change that.
 
